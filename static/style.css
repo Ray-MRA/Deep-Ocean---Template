@@ -164,8 +164,10 @@ h1, h2, h3, p { margin-top: 0; }
 .ring-b { inset: 42px; border-color: rgba(130, 227, 220, .25); }
 .ring-c { inset: 68px; border-color: rgba(130, 227, 220, .35); background: radial-gradient(circle at 35% 30%, rgba(101, 225, 210, .2), transparent 68%); }
 .contact-coordinate { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: rgba(199, 241, 232, .83); font: 9px/1.7 var(--mono); letter-spacing: .15em; text-align: center; }
-.contact-email { position: absolute; right: 25px; bottom: 21px; z-index: 2; margin: 0; color: #78969e; font: 8px var(--mono); letter-spacing: .09em; }
-.contact-email span { margin-left: 9px; color: #b0c6c7; }
+.contact-email { position: absolute; right: 25px; bottom: 21px; z-index: 2; display: flex; align-items: center; flex-wrap: wrap; gap: 5px 9px; max-width: 430px; margin: 0; color: #78969e; font: 8px var(--mono); letter-spacing: .09em; }
+.contact-email .contact-label { color: #78969e; }
+.contact-email a { color: #b0c6c7; transition: color .2s ease; }
+.contact-email a:hover { color: var(--teal); }
 
 .site-footer { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 22px; min-height: 98px; border-top: 1px solid var(--line); }
 .footer-brand { font-size: 14px; }
@@ -253,7 +255,7 @@ h1, h2, h3, p { margin-top: 0; }
   .ring-b { inset: 23px; }
   .ring-c { inset: 37px; }
   .contact-coordinate { font-size: 7px; }
-  .contact-email { right: auto; bottom: 19px; left: 24px; font-size: 7px; }
+  .contact-email { right: auto; bottom: 19px; left: 24px; display: grid; grid-template-columns: auto 1fr; gap: 5px 8px; width: min(180px, calc(100% - 160px)); max-width: 180px; font-size: 7px; }
   .site-footer { grid-template-columns: 1fr auto; gap: 12px; padding-block: 21px; }
   .site-footer p { grid-column: 1; grid-row: 2; font-size: 8px; }
   .back-top { grid-column: 2; grid-row: 1; }
